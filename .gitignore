@@ -1,0 +1,16 @@
+.env
+local.settings.json
+virtual/
+*.zip
+*.pdf
+
+# Common Python ignores
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+.venv/
+build/
+dist/
+*.egg-info/

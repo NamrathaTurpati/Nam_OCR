@@ -1,0 +1,9 @@
+.venv
+*.pyc
+local.settings.json
+.venv/
+.env
+*.zip
+.vscode
+.gitignore
+
